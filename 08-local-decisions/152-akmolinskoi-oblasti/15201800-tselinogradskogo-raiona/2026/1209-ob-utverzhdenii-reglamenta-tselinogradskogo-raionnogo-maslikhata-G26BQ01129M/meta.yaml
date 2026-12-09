@@ -1,0 +1,26 @@
+key: G26BQ01129M
+akn: /akn/kz/act/2026-12-09/G26BQ01129M
+act_code: '233496'
+requisite: Решение Целиноградского районного маслихата Акмолинской области от 9 декабря 2026 года № 11/2-9
+title:
+  rus: Об утверждении регламента Целиноградского районного маслихата
+  kaz: Целиноград аудандық мәслихатының регламентін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕГЛ
+- РЕШ
+approved_on: 2026-12-09
+in_force_from: 2026-12-29
+approved_by:
+- '152018000002'
+versions:
+- date: 2026-12-09
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-09
+  rus: 2026-12-09
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/233496/kaz/09.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/233496/rus/09.12.2026
